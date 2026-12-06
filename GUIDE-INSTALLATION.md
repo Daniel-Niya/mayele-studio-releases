@@ -35,6 +35,24 @@ informations de version et l'empreinte de l'installateur. Si Windows ou un logic
 de sécurité bloque l'exécution, vérifiez l'origine du fichier et suivez la procédure
 autorisée par votre environnement ; Mayele ne désactive aucune protection.
 
+## Commencer à modéliser
+
+- Dans **Méthodes**, choisissez **Processus unifié** et suivez **Par où commencer ?**.
+  **Commencer cette tâche** ouvre le diagramme conseillé avec des consignes repliables.
+- **Ctrl+clic**, **Maj+clic** ou un rectangle dans une zone libre sélectionne plusieurs
+  objets. **Clic droit → Supprimer** agit sur la sélection ; **Ctrl+Z** annule.
+- L'outil **Texte libre** (T) place un texte. Le **double-clic sur un texte modifiable**
+  ouvre sa saisie : **Entrée** applique, **Maj+Entrée** ajoute une ligne, **Échap** annule.
+- **Édition → Insérer une image…** (**Ctrl+I**) ajoute un PNG, JPEG, GIF ou BMP, par
+  exemple une image de robot. Elle est intégrée au projet et reste disponible sans
+  le fichier source. La palette et le clic droit proposent aussi cet outil.
+- Déplacez et redimensionnez les images comme les figures. Leur légende est
+  modifiable par double-clic ; les propriétés proposent **Remplacer l'image…**.
+
+Les projets des versions précédentes restent lisibles. Un projet contenant des
+textes libres ou des images est enregistré en **.mayele v5**, qui nécessite
+**Mayele Studio 0.9.0** ou une version ultérieure.
+
 ## Mettre à jour depuis le logiciel
 
 1. Ouvrez **Aide → Rechercher des mises à jour**.
