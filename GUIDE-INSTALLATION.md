@@ -8,9 +8,17 @@ une autorisation écrite. Vous pouvez partager le lien officiel.
 ## Télécharger la version actuelle
 
 Ouvrez les [téléchargements officiels](https://github.com/Daniel-Niya/mayele-studio-releases/releases).
-Ce dépôt ne présente que la dernière distribution actuelle. Téléchargez le fichier
-**Mayele-Studio-x.y.z-Setup-win-x64.exe**, où x.y.z désigne sa version.
-Le fichier `.sha256` permet d'en vérifier l'empreinte avant l'exécution.
+Ce dépôt ne présente que la dernière distribution actuelle. Vous pouvez télécharger :
+
+- **Mayele-Studio-x.y.z-Windows-x64.zip** : le Setup, son empreinte, ce guide,
+  la licence et la notice regroupés dans une archive. Faites un clic droit sur le
+  ZIP, choisissez **Extraire tout**, puis ouvrez le Setup `.exe` dans le dossier extrait.
+- **Mayele-Studio-x.y.z-Setup-win-x64.exe** : le Setup seul, également utilisé par
+  le mécanisme de mise à jour. Ici, x.y.z désigne la version.
+
+Chaque téléchargement dispose d'un fichier `.sha256` pour vérifier son empreinte.
+L’archive ZIP est sans mot de passe ; son contenu reste soumis aux contrôles de
+sécurité du navigateur et de Windows.
 
 Le code source de l'application n'est pas publié dans ce dépôt. Les archives
 automatiques « Source code » proposées par GitHub correspondent uniquement aux
@@ -20,7 +28,8 @@ documents et informations du canal de distribution.
 
 1. Utilisez **Windows 10 ou 11 en 64 bits**. Java est inclus dans le Setup :
    aucun JDK ni installation séparée de Java n'est nécessaire.
-2. Ouvrez l'installateur téléchargé depuis la page officielle.
+2. Si vous avez choisi le ZIP, extrayez toute l'archive. Ouvrez ensuite le Setup
+   `.exe` téléchargé depuis la page officielle ou présent dans le dossier extrait.
 3. Lisez puis acceptez la licence si vous souhaitez poursuivre.
 4. Choisissez le dossier d'installation et, si vous le souhaitez, un raccourci bureau.
 5. Terminez l'installation, puis ouvrez Mayele Studio depuis le menu Démarrer,
