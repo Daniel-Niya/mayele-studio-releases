@@ -3,7 +3,15 @@
 Application gratuite et propriétaire de conception UML et SysML pour Windows 10/11 x64.
 Java est inclus dans l'installateur.
 
-**[Télécharger la version actuelle](https://github.com/Daniel-Niya/mayele-studio-releases/releases)**
+**[Télécharger l’archive ZIP — Mayele Studio 0.9.0 pour Windows](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v0.9.0/Mayele-Studio-0.9.0-Windows-x64.zip)**
+
+Après téléchargement, utilisez **Extraire tout**, puis ouvrez le fichier
+**Mayele-Studio-0.9.0-Setup-win-x64.exe** dans le dossier extrait.
+L’archive regroupe le Setup, le guide d’installation, la licence, la notice et
+l’empreinte de vérification du Setup.
+
+[Setup EXE seul](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v0.9.0/Mayele-Studio-0.9.0-Setup-win-x64.exe)
+· [Tous les fichiers de la version actuelle](https://github.com/Daniel-Niya/mayele-studio-releases/releases)
 
 Ce dépôt présente uniquement la dernière distribution actuelle. Les anciennes
 distributions publiques sont retirées après vérification de la nouvelle publication.
