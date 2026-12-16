@@ -1,0 +1,18 @@
+MAYELE STUDIO 0.11.1 — VISUELS MICROSOFT STORE
+
+01-architecture-sysml.png
+Concevez l'architecture de votre système avec des blocs SysML et leurs relations de composition.
+
+02-cas-utilisation-uml.png
+Décrivez les acteurs et leurs interactions avec le système grâce aux cas d'utilisation UML.
+
+03-espace-travail.png
+Passez d'un projet à l'autre grâce aux onglets et modifiez les propriétés des éléments de votre modèle.
+
+04-guide-uml-sysml.png
+Consultez le guide intégré pour comprendre les principaux concepts et notations UML et SysML.
+
+logo-store-1080.png : logo officiel exporté en PNG 1080 × 1080, avec transparence conservée.
+Captures : PNG 1920 × 1080, rendus directs de l'interface du JAR 0.11.1, sans décor ni retouche.
+Exemples de bibliothèque inclus dans Mayele ; aucun projet personnel utilisé.
+Concepteur et développeur : Niya Bwenge Daniel.

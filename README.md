@@ -10,8 +10,8 @@ L'installateur Windows x64 est disponible sans redirection à cette adresse :
 https://raw.githubusercontent.com/Daniel-Niya/mayele-studio-releases/store/Mayele-Studio-0.11.1-Setup-win-x64.exe
 ```
 
-La branche publique `store` contient seulement l'installateur, son empreinte,
-le guide d'installation et la licence. Elle ne contient pas le code source.
+La branche publique `store` contient l'installateur, son empreinte, les documents
+et les visuels de la fiche du Store. Elle ne contient pas le code source.
 Le fichier est identique à celui publié dans la release officielle 0.11.1 :
 
 - Taille : **29 285 753 octets**.
@@ -72,6 +72,36 @@ une nouvelle URL, avec ses empreintes et son manifeste, plutôt que modifier
 l'installateur 0.11.1 déjà publié.
 
 ## Maintenir la distribution
+
+### Visuels de la fiche française
+
+`export-store-assets.ps1` compile un outil séparé contre le JAR déjà construit.
+Il exporte quatre vues de l'interface réelle en **PNG 1920 × 1080**, le logo officiel
+en **PNG 1080 × 1080** et un fichier de légendes françaises. Il utilise uniquement
+les exemples de bibliothèque intégrés, sans charger les projets personnels ni les
+préférences utilisateur. Aucun outil de capture n'est ajouté au JAR ou au Setup.
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\export-store-assets.ps1
+```
+
+Les fichiers se trouvent dans `dist/store-assets-0.11.1`, avec l'archive
+`dist/Mayele-Studio-0.11.1-Visuels-Store.zip`. Le script contrôle le format PNG,
+les dimensions, la taille inférieure à 50 Mo et la différence entre les images.
+Les légendes sont destinées aux champs du Store ; elles ne sont pas superposées
+aux captures. Le logo source reste intact et sa transparence est conservée.
+
+Fichiers officiels pour la fiche française :
+
+- [Logo principal PNG 1080 × 1080](https://raw.githubusercontent.com/Daniel-Niya/mayele-studio-releases/store/assets/0.11.1/logo-store-1080.png).
+- [Quatre captures, logo et légendes en ZIP](https://raw.githubusercontent.com/Daniel-Niya/mayele-studio-releases/store/assets/0.11.1/Mayele-Studio-0.11.1-Visuels-Store.zip).
+
+Les quatre captures présentent l'architecture SysML, les cas d'utilisation UML,
+les onglets et propriétés d'un diagramme de classes, puis le guide UML/SysML intégré.
+Importer les images PNG dans la fiche **Français** ; copier les légendes proposées
+dans les champs correspondants. Le ZIP doit être extrait avant l'importation.
+
+### Packages et mises à jour
 
 Le dépôt source reste privé. La branche `main`, ses cinq fichiers et le canal de
 mise à jour restent indépendants de la branche `store`. Les téléchargements GitHub
