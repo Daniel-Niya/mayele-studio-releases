@@ -13,6 +13,7 @@ Passez d'un projet à l'autre grâce aux onglets et modifiez les propriétés de
 Consultez le guide intégré pour comprendre les principaux concepts et notations UML et SysML.
 
 logo-store-1080.png : logo officiel exporté en PNG 1080 × 1080, avec transparence conservée.
+affiche-store-720x1080.png : affiche 2:3 en PNG 720 × 1080 ; logo et textes dans les deux tiers supérieurs.
 Captures : PNG 1920 × 1080, rendus directs de l'interface du JAR 0.11.1, sans décor ni retouche.
 Exemples de bibliothèque inclus dans Mayele ; aucun projet personnel utilisé.
 Concepteur et développeur : Niya Bwenge Daniel.

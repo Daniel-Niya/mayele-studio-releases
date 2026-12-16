@@ -77,7 +77,7 @@ l'installateur 0.11.1 déjà publié.
 
 `export-store-assets.ps1` compile un outil séparé contre le JAR déjà construit.
 Il exporte quatre vues de l'interface réelle en **PNG 1920 × 1080**, le logo officiel
-en **PNG 1080 × 1080** et un fichier de légendes françaises. Il utilise uniquement
+en **PNG 1080 × 1080**, une affiche **PNG 720 × 1080** et des légendes françaises. Il utilise uniquement
 les exemples de bibliothèque intégrés, sans charger les projets personnels ni les
 préférences utilisateur. Aucun outil de capture n'est ajouté au JAR ou au Setup.
 
@@ -94,7 +94,15 @@ aux captures. Le logo source reste intact et sa transparence est conservée.
 Fichiers officiels pour la fiche française :
 
 - [Logo principal PNG 1080 × 1080](https://raw.githubusercontent.com/Daniel-Niya/mayele-studio-releases/store/assets/0.11.1/logo-store-1080.png).
-- [Quatre captures, logo et légendes en ZIP](https://raw.githubusercontent.com/Daniel-Niya/mayele-studio-releases/store/assets/0.11.1/Mayele-Studio-0.11.1-Visuels-Store.zip).
+- [Affiche portrait 2:3 PNG 720 × 1080](https://raw.githubusercontent.com/Daniel-Niya/mayele-studio-releases/store/assets/0.11.1/affiche-store-720x1080.png).
+- [Quatre captures, logo, affiche et légendes en ZIP](https://raw.githubusercontent.com/Daniel-Niya/mayele-studio-releases/store/assets/0.11.1/Mayele-Studio-0.11.1-Visuels-Store.zip).
+
+L'affiche reprend les couleurs du splash et le logo officiel, avec des motifs
+de modélisation discrets. Le nom du logiciel, le logo et les textes restent dans
+les deux tiers supérieurs pour éviter les superpositions du Store en bas d'image.
+Le crédit reprend `AppInfo.DESIGNER`. L'affiche ne contient ni photo ni numéro de
+version intégré ; son export ne modifie pas les captures ou le logo source.
+Importer ce fichier dans **Illustration d'affiche 2:3**.
 
 Les quatre captures présentent l'architecture SysML, les cas d'utilisation UML,
 les onglets et propriétés d'un diagramme de classes, puis le guide UML/SysML intégré.
