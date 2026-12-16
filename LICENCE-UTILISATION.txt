@@ -1,0 +1,77 @@
+﻿MAYELE STUDIO — LICENCE D'UTILISATION GRATUITE ET PROPRIÉTAIRE
+Version 1.0 — 6 décembre 2026
+Titulaire : Niya Bwenge Daniel
+Contact : supportmayelefintech@gmail.com
+
+1. Nature du logiciel
+Mayele Studio est gratuit à utiliser. Son code source reste la propriété de
+son concepteur et n'est pas librement modifiable ou redistribuable. Si le
+logiciel vous est utile, vous pouvez contribuer volontairement à son
+amélioration et à sa maintenance.
+
+Cette licence accorde des droits d'utilisation. Elle ne constitue pas une
+licence open source et ne transfère pas la propriété du logiciel, de son
+code, de son identité visuelle ou de sa documentation.
+
+2. Droits accordés
+Vous pouvez télécharger une copie depuis une source de téléchargement
+officiellement désignée par le titulaire, l'installer et l'utiliser à titre
+personnel, pédagogique, associatif ou professionnel, sans redevance.
+Vous pouvez conserver les copies de sauvegarde nécessaires à votre propre
+utilisation. Chaque autre utilisateur doit obtenir sa copie par un canal
+officiel ; le titulaire peut accorder des autorisations particulières par écrit.
+
+3. Absence de droit de redistribution
+Sans autorisation écrite préalable du titulaire, vous ne pouvez pas publier,
+héberger, transférer ou redistribuer Mayele Studio, son installateur, ses
+binaires ou ses sources, gratuitement ou contre paiement. Sont notamment
+exclus les miroirs de téléchargement, la revente, la sous-licence et
+l'inclusion du logiciel dans un autre paquet de distribution.
+Vous pouvez partager un lien vers le téléchargement officiel.
+
+4. Modification et attribution
+Sans autorisation écrite préalable, vous ne pouvez pas modifier le logiciel,
+diffuser une version dérivée, retirer ses mentions de propriété ni présenter
+le logiciel comme votre création. Aucun droit d'accès au code source ou de
+publication de celui-ci n'est accordé par cette licence.
+Ces restrictions s'appliquent sous réserve des droits et exceptions auxquels
+la loi applicable ne permet pas de déroger.
+
+5. Vos projets et productions
+Vous conservez vos droits sur vos modèles, diagrammes, données et documents
+originaux créés avec le logiciel. Vous pouvez les modifier, les exporter,
+les publier et les partager selon les droits que vous détenez sur leur contenu.
+La restriction de redistribution du logiciel ne s'applique pas à ces productions.
+
+6. Contributions volontaires
+Le don est facultatif. Il ne conditionne ni l'utilisation du logiciel ni
+l'accès à ses fonctions, et n'achète aucun droit sur son code, aucune
+prestation de support particulière ni aucun engagement de développement.
+Une référence de transaction saisie dans Mayele Studio est une déclaration
+de l'utilisateur. Elle ne constitue ni une validation par Orange Money,
+ni une preuve de réception des fonds, ni un reçu fiscal.
+
+7. Composants tiers
+Les composants tiers, notamment FlatLaf, Eclipse Temurin/OpenJDK et les
+éléments de l'installateur NSIS, conservent leurs licences et leurs notices.
+Cette licence ne limite pas les droits accordés séparément par ces licences.
+Les notices correspondantes sont fournies dans third-party, runtime/legal
+et les ressources du JAR. La présente licence vise les éléments propres
+à Mayele Studio dont le titulaire détient les droits.
+
+8. Fonctionnement et responsabilité
+Le logiciel est fourni dans l'état de la version livrée. Il s'agit d'un
+outil d'assistance à la modélisation ; vous devez relire vos modèles et
+conserver vos propres sauvegardes. Aucune disponibilité permanente, prise
+en charge de toutes les normes, absence de défaut ou adéquation à un besoin
+particulier n'est promise. Les limites de garantie et de responsabilité
+ne s'appliquent que dans la mesure autorisée par la loi applicable et ne
+suppriment aucun droit impératif de l'utilisateur.
+
+9. Respect des conditions
+L'utilisation est autorisée dans le respect de ces conditions. En cas de
+manquement, les droits non autorisés ne peuvent être invoqués pour continuer
+à diffuser ou modifier le logiciel. Vous pouvez cesser de l'utiliser et
+le désinstaller à tout moment, en conservant vos propres projets.
+Pour toute autorisation de redistribution ou de modification, contactez
+le titulaire à supportmayelefintech@gmail.com.
