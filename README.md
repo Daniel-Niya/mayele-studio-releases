@@ -104,6 +104,24 @@ Le crédit reprend `AppInfo.DESIGNER`. L'affiche ne contient ni photo ni numéro
 version intégré ; son export ne modifie pas les captures ou le logo source.
 Importer ce fichier dans **Illustration d'affiche 2:3**.
 
+## Visuels complémentaires pour la fiche MSIX
+
+Les icônes PNG conservent le logo officiel et sa transparence :
+
+- [Icône 1:1 — 300 × 300](assets/vignettes/logo-vignette-300.png)
+- [Icône 1:1 — 150 × 150](assets/vignettes/logo-vignette-150.png)
+- [Icône 1:1 — 71 × 71](assets/vignettes/logo-vignette-71.png)
+
+Illustrations promotionnelles 16:9, assorties au logo et à l'affiche :
+
+- [PNG 1920 × 1080](assets/illustrations/illustration-16x9-1920x1080.png)
+- [PNG 3840 × 2160](assets/illustrations/illustration-16x9-3840x2160.png)
+
+Ces illustrations ne comportent pas de texte, de drapeau, de photo ou de capture
+d'interface. Les éléments essentiels restent dans les deux tiers supérieurs,
+selon les [consignes Microsoft](https://learn.microsoft.com/fr-fr/windows/apps/publish/publish-your-app/msix/screenshots-and-images).
+Choisir le PNG de la taille demandée dans chaque champ Partner Center.
+
 Les quatre captures présentent l'architecture SysML, les cas d'utilisation UML,
 les onglets et propriétés d'un diagramme de classes, puis le guide UML/SysML intégré.
 Importer les images PNG dans la fiche **Français** ; copier les légendes proposées
