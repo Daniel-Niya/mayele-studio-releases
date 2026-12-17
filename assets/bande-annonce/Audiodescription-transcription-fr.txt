@@ -1,0 +1,20 @@
+﻿00:00:00.300
+Sur un fond bleu nuit, le logo cyan et violet de Mayele Studio apparaît.
+
+00:00:05.000
+L'interface affiche des blocs Sys M L. Un bloc Gestion des prêts est ajouté puis relié à l'architecture.
+
+00:00:13.000
+Un acteur et deux cas d'utilisation sont visibles. L'acteur se déplace, les associations suivent, puis une ligne est ajustée.
+
+00:00:21.000
+Un diagramme de classes apparaît. Deux classes sont sélectionnées, leur couleur change, puis elles sont copiées dans la vue.
+
+00:00:29.200
+Deux projets s'affichent en onglets. Le projet actif change et l'explorateur se replie pour agrandir le dessin.
+
+00:00:35.200
+Le guide intégré s'ouvre. Il présente les concepts, les diagrammes et les méthodes de modélisation.
+
+00:00:40.200
+Le logo revient. Mayele Studio, conçu par Niya Bwenge Daniel.

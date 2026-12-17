@@ -129,7 +129,7 @@ dans les champs correspondants. Le ZIP doit être extrait avant l'importation.
 
 ### Packages et mises à jour
 
-Le dépôt source reste privé. La branche `main`, ses cinq fichiers et le canal de
+Le dépôt source reste privé. La branche `main`, ses documents et le canal de
 mise à jour restent indépendants de la branche `store`. Les téléchargements GitHub
 Releases continuent à fonctionner pour le site et les mises à jour de l'application.
 
@@ -141,3 +141,20 @@ le retrait de l'ancien package après son remplacement dans le Store.
 
 Références Microsoft : [packages EXE/MSI](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/msi/upload-app-packages)
 et [exigences des packages](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/msi/app-package-requirements).
+
+## Bande-annonce de présentation
+
+**[Télécharger la bande-annonce et les fichiers d'accessibilité en ZIP](assets/bande-annonce/Mayele-Studio-Bande-annonce-Store.zip)**
+
+Extraire le ZIP puis charger le MP4 dans **Bandes-annonces**. Associer ensuite :
+
+- la [miniature PNG 1920 × 1080](assets/bande-annonce/Mayele-Studio-Miniature-1920x1080.png) ;
+- les [sous-titres français WebVTT](assets/bande-annonce/Mayele-Studio-Sous-titres-fr.vtt) ;
+- l'[audiodescription française MP3](assets/bande-annonce/Mayele-Studio-Audiodescription-fr.mp3).
+
+Titre : **Mayele Studio — Concevez et modélisez avec UML et SysML**.
+
+Le montage dure environ 45 secondes en Full HD et présente les composants réels
+du logiciel avec des manipulations scriptées et des projets de démonstration.
+La narration est une voix française de synthèse. Le concepteur et développeur
+est **Niya Bwenge Daniel**. Aucun code source n'est inclus dans l'archive.

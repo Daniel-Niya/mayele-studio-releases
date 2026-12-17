@@ -1,0 +1,26 @@
+﻿MAYELE STUDIO — BANDE-ANNONCE MICROSOFT STORE
+
+Titre a saisir : Mayele Studio — Concevez et modélisez avec UML et SysML
+
+Video : Mayele-Studio-Bande-annonce-Store-fr.mp4
+Miniature : Mayele-Studio-Miniature-1920x1080.png
+Sous-titres francais : Mayele-Studio-Sous-titres-fr.vtt
+Piste alternative d'audiodescription francaise : Mayele-Studio-Audiodescription-fr.mp3
+Transcription : Audiodescription-transcription-fr.txt
+
+Dans Partner Center, charger le MP4 dans Bandes-annonces, puis associer la
+miniature PNG, le titre, le fichier WebVTT et la description audio MP3.
+Ne pas charger le ZIP directement : extraire son contenu.
+
+Montage de 45 secondes, 1920 x 1080, 30 images/s, H.264 AVC1 High,
+50 Mbit/s, YUV 4:2:0, audio AAC-LC stereo 48 kHz 384 kbit/s.
+Miniature extraite de la video. Voix francaise Windows de synthese.
+Aucune musique commerciale, aucun enregistrement de voix du concepteur.
+
+Les demonstrations utilisent les composants Swing reels du JAR 1.0.0,
+avec des manipulations scriptees et des projets fictifs. Aucun projet personnel,
+aucune preference ni presse-papiers systeme ne sont utilises. Les temps de
+chargement ne sont pas mesures ni revendiques par le montage.
+Concepteur et developpeur : Niya Bwenge Daniel.
+Editeur de la fiche Store : HEAVEN SOFT CORPORATION.
+La certification Microsoft reste necessaire.
