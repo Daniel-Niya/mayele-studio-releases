@@ -19,6 +19,7 @@ Il ne contient pas le code source de Mayele Studio.
 
 - [Guide d'installation et de mise à jour](GUIDE-INSTALLATION.md)
 - [Licence d'utilisation](LICENCE-UTILISATION.txt)
+- [Politique de confidentialité](POLITIQUE-CONFIDENTIALITE.md)
 
 Le logiciel recherche les mises à jour depuis ce canal, puis vérifie la signature
 des informations de version et l'empreinte du Setup téléchargé. Aucun installateur
