@@ -26,6 +26,27 @@ documents et informations du canal de distribution.
 
 ## Première installation
 
+### Linux : Debian, Ubuntu, Linux Mint et Fedora
+
+La release propose aussi un paquet `.deb` pour Debian 12+, Ubuntu 24.04+ et
+Linux Mint 22+, et un paquet `.rpm` pour Fedora. Dans le dossier du téléchargement :
+
+```sh
+# Debian / Ubuntu / Linux Mint
+sudo apt install ./Mayele-Studio-x.y.z-linux-all.deb
+# Fedora
+sudo dnf install ./Mayele-Studio-x.y.z-linux-noarch.rpm
+```
+
+Remplacez `x.y.z` par la version téléchargée. Java et les polices sont installés
+par APT ou DNF si nécessaire : une connexion peut être requise. Lancez ensuite
+**Mayele Studio** dans le menu des applications, puis choisissez votre langue.
+Les mises à jour Linux s'effectuent en installant le nouveau paquet ; le programme
+ne lance pas le Setup Windows. Pour désinstaller : `sudo apt remove mayele-studio`
+ou `sudo dnf remove mayele-studio`. Vos projets personnels sont conservés.
+
+### Windows
+
 1. Utilisez **Windows 10 ou 11 en 64 bits**. Java est inclus dans le Setup :
    aucun JDK ni installation séparée de Java n'est nécessaire.
 2. Si vous avez choisi le ZIP, extrayez toute l'archive. Ouvrez ensuite le Setup

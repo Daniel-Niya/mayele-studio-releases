@@ -1,77 +1,25 @@
-# Mayele Studio — préparation Microsoft Store
+# Mayele Studio 1.1.0 — distribution et ressources Microsoft Store
 
 Concepteur et développeur : **Niya Bwenge Daniel**.
 
-## URL directe du package 0.11.1
+**[Télécharger la version actuelle : Windows, Debian/Ubuntu/Linux Mint et Fedora](https://github.com/Daniel-Niya/mayele-studio-releases/releases/latest)**
 
-L'installateur Windows x64 est disponible sans redirection à cette adresse :
+La release regroupe le Setup Windows x64 et son ZIP, les paquets Linux DEB et RPM,
+les empreintes SHA-256 et le guide d'installation. Le dépôt public contient les
+fichiers de distribution et les visuels ; le code source de l'application reste privé.
 
-```text
-https://raw.githubusercontent.com/Daniel-Niya/mayele-studio-releases/store/Mayele-Studio-0.11.1-Setup-win-x64.exe
-```
+## Paquet destiné à la fiche MSIX
 
-La branche publique `store` contient l'installateur, son empreinte, les documents
-et les visuels de la fiche du Store. Elle ne contient pas le code source.
-Le fichier est identique à celui publié dans la release officielle 0.11.1 :
+[Télécharger Mayele Studio 1.1.0.0 pour Partner Center](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.0/Mayele-Studio-1.1.0-Store-x64.msix)
 
-- Taille : **29 285 753 octets**.
-- SHA-256 : `97e417c51e0a66152afd5f03026127155063fde605ef363042084d77f08a75ca`.
-- Architecture : **x64** ; type : **EXE** ; installation silencieuse : **`/S`**.
-- Installation pour l'utilisateur courant ; Java est inclus, sans téléchargement
-  de composants pendant l'installation.
+Chargez ce fichier dans la fiche MSIX de Partner Center avec l'identité officielle
+`HEAVENSOFTCORPORATION.MAYELESTUDIO`. Microsoft assurera la signature après
+certification. Les contrôles locaux MakeAppx et les diagnostics du contenu ont
+réussi ; le paquet téléchargé n'est pas encore signé pour une installation autonome.
 
-Les liens `github.com/.../releases/download/...` passent par une redirection.
-Les adresses temporaires obtenues après cette redirection ont une expiration :
-elles ne conviennent pas pour une URL de package permanente.
-
-## Codes de retour de l'installateur
-
-L'installateur NSIS 0.11.1 utilise les codes suivants, sans codes personnalisés :
-
-| Code | Signification | Champ Partner Center |
-| --- | --- | --- |
-| `0` | Exécution normale, sans erreur signalée | Installation réussie |
-| `1` | Installation annulée par l'utilisateur | Installation annulée par l'utilisateur |
-| `2` | Installation interrompue par le programme d'installation | Divers scénarios d'échec d'installation |
-
-Le code `2` couvre notamment un contrôle initial incompatible (Windows ou
-architecture non pris en charge) ou l'échec de l'attente d'une application à fermer.
-Il n'identifie pas à lui seul un problème de disque, de réseau ou de sécurité.
-Aucun code distinct n'est implémenté pour ces scénarios : laisser leurs champs vides.
-
-Documentation publique de ces codes pour Partner Center :
-
-```text
-https://github.com/Daniel-Niya/mayele-studio-releases/blob/store/README.md#codes-de-retour-de-linstallateur
-```
-
-Référence : [NSIS — Error Levels](https://nsis.sourceforge.io/Docs/AppendixD.html#D.1).
-
-## Vérifier l'adresse et les octets
-
-La réponse à la requête initiale doit être **HTTP 200**, avec le fichier binaire,
-sans en-tête `Location`. Pour vérifier les en-têtes, ne pas suivre les redirections :
-
-```powershell
-curl.exe -I --max-time 30 "https://raw.githubusercontent.com/Daniel-Niya/mayele-studio-releases/store/Mayele-Studio-0.11.1-Setup-win-x64.exe"
-```
-
-Un téléchargement complet doit également avoir la taille et le SHA-256 ci-dessus.
-Une réponse HTTP correcte ne constitue pas une certification Microsoft Store.
-
-## Signature et certification
-
-Le Setup 0.11.1 actuel n'est **pas signé avec Authenticode**. Cette publication
-résout l'accès direct au fichier ; elle ne rend pas le package conforme à toutes
-les exigences du Store. Pour la soumission EXE/MSI, l'installateur et ses fichiers
-Portable Executable doivent porter une signature de code reconnue par Microsoft.
-La signature RSA du manifeste de mise à jour Mayele ne remplace pas Authenticode.
-
-Un fichier signé aura des octets différents : publier une nouvelle version et
-une nouvelle URL, avec ses empreintes et son manifeste, plutôt que modifier
-l'installateur 0.11.1 déjà publié.
-
-## Maintenir la distribution
+Le choix de langue est proposé avant l'installation EXE Windows, ou au premier
+lancement pour les éditions Linux et MSIX. Français, anglais, arabe et portugais
+sont embarqués dans le logiciel.
 
 ### Visuels de la fiche française
 
@@ -129,18 +77,10 @@ dans les champs correspondants. Le ZIP doit être extrait avant l'importation.
 
 ### Packages et mises à jour
 
-Le dépôt source reste privé. La branche `main`, ses documents et le canal de
-mise à jour restent indépendants de la branche `store`. Les téléchargements GitHub
-Releases continuent à fonctionner pour le site et les mises à jour de l'application.
-
-Ne pas remplacer le fichier associé à une URL soumise au Store. Conserver cette
-adresse tant qu'elle est référencée par le Store ; la suppression automatique des
-anciennes releases ne gère pas la branche `store`. Pour une version suivante,
-préparer et vérifier sa nouvelle URL, mettre à jour Partner Center, puis examiner
-le retrait de l'ancien package après son remplacement dans le Store.
-
-Références Microsoft : [packages EXE/MSI](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/msi/upload-app-packages)
-et [exigences des packages](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/msi/app-package-requirements).
+Le code source reste dans le dépôt privé. Les installateurs actuels sont regroupés
+dans la release publique 1.1.0. L'édition EXE utilise le canal officiel de mise à
+jour ; le MSIX est géré par le Microsoft Store après certification. Les éditions
+Linux se mettent à jour avec le nouveau paquet `.deb` ou `.rpm`.
 
 ## Bande-annonce de présentation
 
