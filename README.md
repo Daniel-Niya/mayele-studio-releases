@@ -39,6 +39,26 @@ Les fiches se remplissent manuellement : ce dossier ne soumet rien au Store et
 ne constitue pas un fichier CSV d'import. Les textes complets de la licence et
 de la politique de confidentialité restent en français.
 
+#### Image d'affiche — accès direct aux deux tailles
+
+**[Télécharger uniquement les six affiches EN / AR / PT en ZIP](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.1/Mayele-Studio-1.1.1-Affiches-Store-EN-AR-PT.zip)**
+
+Extraire le ZIP puis ouvrir **00-AFFICHES.html**, ou enregistrer un PNG directement :
+
+| Langue | 720 × 1080 | 1 440 × 2 160 |
+| --- | --- | --- |
+| Anglais — en-US | [PNG](assets/1.1.1/affiches/en-US/image-affiche-720x1080.png) | [PNG](assets/1.1.1/affiches/en-US/image-affiche-1440x2160.png) |
+| Arabe — ar | [PNG](assets/1.1.1/affiches/ar/image-affiche-720x1080.png) | [PNG](assets/1.1.1/affiches/ar/image-affiche-1440x2160.png) |
+| Portugais — pt-PT | [PNG](assets/1.1.1/affiches/pt-PT/image-affiche-720x1080.png) | [PNG](assets/1.1.1/affiches/pt-PT/image-affiche-1440x2160.png) |
+
+Ces dimensions correspondent au ratio **2:3** dans la
+[documentation Microsoft](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/msix/screenshots-and-images).
+Si votre formulaire indique « 9:16 » avec ces dimensions, choisissez les dimensions
+affichées : les PNG fournis font exactement 720 × 1080 et 1440 × 2160 pixels.
+Ce sont les mêmes illustrations que dans le dossier complet, regroupées sans
+recadrage ni modification. Chargez un PNG dans le champ Image d'affiche de sa
+langue ; ne chargez pas le ZIP comme image.
+
 ### Visuels de la fiche française
 
 `export-store-assets.ps1` compile un outil séparé contre le JAR déjà construit.
