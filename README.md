@@ -1,4 +1,4 @@
-# Mayele Studio 1.1.0 — distribution et ressources Microsoft Store
+# Mayele Studio 1.1.1 — distribution et ressources Microsoft Store
 
 Concepteur et développeur : **Niya Bwenge Daniel**.
 
@@ -10,7 +10,7 @@ fichiers de distribution et les visuels ; le code source de l'application reste 
 
 ## Paquet destiné à la fiche MSIX
 
-[Télécharger Mayele Studio 1.1.0.0 pour Partner Center](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.0/Mayele-Studio-1.1.0-Store-x64.msix)
+[Télécharger Mayele Studio 1.1.1.0 pour Partner Center](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.1/Mayele-Studio-1.1.1-Store-x64.msix)
 
 Chargez ce fichier dans la fiche MSIX de Partner Center avec l'identité officielle
 `HEAVENSOFTCORPORATION.MAYELESTUDIO`. Microsoft assurera la signature après
@@ -78,7 +78,7 @@ dans les champs correspondants. Le ZIP doit être extrait avant l'importation.
 ### Packages et mises à jour
 
 Le code source reste dans le dépôt privé. Les installateurs actuels sont regroupés
-dans la release publique 1.1.0. L'édition EXE utilise le canal officiel de mise à
+dans la release publique 1.1.1. L'édition EXE utilise le canal officiel de mise à
 jour ; le MSIX est géré par le Microsoft Store après certification. Les éditions
 Linux se mettent à jour avec le nouveau paquet `.deb` ou `.rpm`.
 
