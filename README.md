@@ -21,6 +21,24 @@ Le choix de langue est proposé avant l'installation EXE Windows, ou au premier
 lancement pour les éditions Linux et MSIX. Français, anglais, arabe et portugais
 sont embarqués dans le logiciel.
 
+### Dossier des fiches anglaise, arabe et portugaise
+
+**[Télécharger le dossier Microsoft Store EN / AR / PT pour la version 1.1.1](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.1/Mayele-Studio-1.1.1-MS-Store-EN-AR-PT.zip)**
+
+Extraire le ZIP puis ouvrir **00-COMMENCER.html**. Il contient trois fiches prêtes
+à copier dans Partner Center : anglais **en-US**, arabe **ar** et portugais
+**pt-PT**. La fiche française déjà saisie est conservée.
+
+Chaque langue dispose de six captures de l'interface réelle en 1920 × 1080,
+de sept tailles du logo officiel, de deux affiches 2:3 et de deux illustrations
+16:9. Les descriptions, fonctionnalités, mots-clés, légendes et informations
+de support sont localisés. Le paquet MSIX officiel est inclus dans **00-MSIX**.
+
+Les dimensions, limites de texte et empreintes des fichiers ont été vérifiées.
+Les fiches se remplissent manuellement : ce dossier ne soumet rien au Store et
+ne constitue pas un fichier CSV d'import. Les textes complets de la licence et
+de la politique de confidentialité restent en français.
+
 ### Visuels de la fiche française
 
 `export-store-assets.ps1` compile un outil séparé contre le JAR déjà construit.
