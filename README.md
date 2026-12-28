@@ -4,18 +4,18 @@ Application gratuite et propriétaire de conception UML et SysML pour Windows et
 Interface en français, anglais, arabe et portugais. Java est inclus dans le Setup Windows
 et installé par le gestionnaire de paquets sous Linux.
 
-**[Télécharger l’archive ZIP — Mayele Studio 1.1.0 pour Windows](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.0/Mayele-Studio-1.1.0-Windows-x64.zip)**
+**[Télécharger l’archive ZIP — Mayele Studio 1.1.1 pour Windows](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.1/Mayele-Studio-1.1.1-Windows-x64.zip)**
 
 Après téléchargement, utilisez **Extraire tout**, puis ouvrez le fichier
-**Mayele-Studio-1.1.0-Setup-win-x64.exe** dans le dossier extrait.
+**Mayele-Studio-1.1.1-Setup-win-x64.exe** dans le dossier extrait.
 L’archive regroupe le Setup, le guide d’installation, la licence, la notice et
 l’empreinte de vérification du Setup.
 
-[Setup EXE seul](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.0/Mayele-Studio-1.1.0-Setup-win-x64.exe)
+[Setup EXE seul](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.1/Mayele-Studio-1.1.1-Setup-win-x64.exe)
 · [Tous les fichiers de la version actuelle](https://github.com/Daniel-Niya/mayele-studio-releases/releases)
 
-**Linux :** [Debian / Ubuntu / Linux Mint (.deb)](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.0/Mayele-Studio-1.1.0-linux-all.deb)
-· [Fedora (.rpm)](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.0/Mayele-Studio-1.1.0-linux-noarch.rpm)
+**Linux :** [Debian / Ubuntu / Linux Mint (.deb)](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.1/Mayele-Studio-1.1.1-linux-all.deb)
+· [Fedora (.rpm)](https://github.com/Daniel-Niya/mayele-studio-releases/releases/download/v1.1.1/Mayele-Studio-1.1.1-linux-noarch.rpm)
 
 Installez avec `sudo apt install ./nom-du-paquet.deb` ou
 `sudo dnf install ./nom-du-paquet.rpm`. Le guide précise les versions visées.
